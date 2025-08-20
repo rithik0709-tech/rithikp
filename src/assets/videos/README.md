@@ -1,0 +1,1 @@
+Place your background video file (MP4 format) in this folder and name it 'background.mp4'
