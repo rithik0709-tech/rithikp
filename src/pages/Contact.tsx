@@ -19,7 +19,7 @@ export default function Contact() {
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+
     try {
       const formData = new FormData(e.currentTarget);
       const response = await fetch(`https://formspree.io/f/${FORMSPREE_KEY}`, {
@@ -185,7 +185,7 @@ export default function Contact() {
                 </span>
                 <Send className="w-4 h-4 md:w-5 md:h-5" />
               </motion.button>
-              
+
               {submitStatus === 'success' && (
                 <p className="text-green-500 text-sm text-center">Message sent successfully!</p>
               )}

@@ -37,7 +37,7 @@ const certifications = [
   }
 ];
 
-function CertificationBox({ cert, index }: { 
+function CertificationBox({ cert, index }: {
   cert: typeof certifications[0];
   index: number;
 }) {
@@ -107,17 +107,17 @@ function CertificationBox({ cert, index }: {
                   className="w-full h-full object-cover"
                 />
               </div>
-              
+
               <div className="flex items-center justify-between mb-4">
                 <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-500 to-purple-500">
                   {cert.title}
                 </h3>
                 <Award className="text-red-500 w-8 h-8" />
               </div>
-              
+
               <p className="text-gray-400 mb-2">{cert.issuer} • {cert.date}</p>
               <p className="text-gray-300 mb-6">{cert.description}</p>
-              
+
               <div className="mb-6">
                 <div className="flex justify-between mb-2">
                   <span className="text-lg font-semibold">{cert.level}</span>
@@ -132,7 +132,7 @@ function CertificationBox({ cert, index }: {
                   />
                 </div>
               </div>
-              
+
               <div className="mb-6">
                 <h4 className="text-lg font-semibold mb-3">Skills Acquired</h4>
                 <div className="flex flex-wrap gap-2">
@@ -146,7 +146,7 @@ function CertificationBox({ cert, index }: {
                   ))}
                 </div>
               </div>
-              
+
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}

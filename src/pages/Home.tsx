@@ -97,7 +97,7 @@ export default function Home() {
             >
               <div className="w-[400px] h-[400px] rounded-full overflow-hidden border-4 border-white/10 shadow-2xl">
                 <img
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&h=800"
+                  src="Me.jpg"
                   alt="Profile"
                   className="w-full h-full object-cover"
                 />
